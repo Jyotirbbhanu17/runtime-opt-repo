@@ -1,0 +1,8 @@
+build/
+logs/
+results/
+final/build/
+final/logs/
+final/results/
+__pycache__/
+*.o
